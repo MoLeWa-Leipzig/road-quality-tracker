@@ -1,0 +1,39 @@
+# Local files and editor settings
+.DS_Store
+.history/
+.idea/
+.vscode/
+*.iml
+*.log
+*.pyc
+/refactor/
+
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/devtools_options.yaml
+app.*.symbols
+app.*.map.json
+*.apk
+*.aab
+
+# Local configuration and signing
+.env
+.env.*
+!.env.example
+!.env.sample
+key.properties
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Local recordings
+*.hive
+*.sqlite
+*.sqlite3

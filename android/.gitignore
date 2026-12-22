@@ -1,0 +1,13 @@
+# Gradle and Flutter generated files
+/.gradle/
+/gradlew
+/gradlew.bat
+/gradle/wrapper/gradle-wrapper.jar
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Android Studio output
+/captures/
+/app/debug/
+/app/profile/
+/app/release/

@@ -1,0 +1,49 @@
+{
+  "sessions": [
+    {
+      "id": "synthetic-example-session",
+      "name": "Synthetic ratings",
+      "runType": "labeling",
+      "startTime": "2026-01-15T12:00:00.080+00:00",
+      "endTime": "2026-01-15T12:00:03.080+00:00",
+      "tags": [
+        "Demo"
+      ],
+      "labelEvents": [
+        {
+          "tClient": "2026-01-15T12:00:00.450+00:00",
+          "label": "medium"
+        }
+      ],
+      "labeledPoints": [
+        {
+          "timestamp": "2026-01-15T12:00:01.080+00:00",
+          "location": {
+            "lat": 0.001,
+            "lon": 0.002002
+          },
+          "label": "medium",
+          "isPothole": false
+        },
+        {
+          "timestamp": "2026-01-15T12:00:02.080+00:00",
+          "location": {
+            "lat": 0.001,
+            "lon": 0.002078
+          },
+          "label": "bad",
+          "isPothole": true
+        },
+        {
+          "timestamp": "2026-01-15T12:00:03.080+00:00",
+          "location": {
+            "lat": 0.001,
+            "lon": 0.002141
+          },
+          "label": "medium",
+          "isPothole": false
+        }
+      ]
+    }
+  ]
+}
